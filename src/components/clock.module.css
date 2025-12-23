@@ -1,0 +1,18 @@
+.clock {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  font-size: 50px; /* Увеличил размер шрифта с 24px до 40px */
+  font-weight: bold;
+  color: #333;
+  text-shadow: 4px 4px 6px rgba(0, 0, 0, 0.3); /* Добавлена тень для объема */
+  font-family: 'Arial', sans-serif; /* Изменен шрифт на Arial */
+  transition: 2s;
+}
+
+.clock:hover {
+    font-size: 85px;
+    color:#685d5d ;
+    text-shadow: 5px 5px 7px rgba(0, 0, 0, 0.6);
+    cursor: pointer;
+}
